@@ -1,0 +1,151 @@
+ID_Paciente,Edad,Genero,Diagnostico,Tratamiento_Asignado,Sesiones_Asistidas,Dolor_Pre_EVA,Dolor_Post_EVA
+PAC-001,23,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,14,8,6
+PAC-002,28,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,10,5
+PAC-003,48,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,12,8,3
+PAC-004,35,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,13,9,7
+PAC-005,35,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,10,7
+PAC-006,51,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,6,1
+PAC-007,50,Femenino,Hernia Discal L4-L5,Terapia Manual,14,8,4
+PAC-008,27,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,12,8,5
+PAC-009,34,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,13,6,1
+PAC-010,50,Masculino,Hernia Discal L4-L5,Protocolo Combinado,12,7,1
+PAC-011,24,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,7,6,1
+PAC-012,35,Femenino,Lumbociática Aguda,Electroterapia Avanzada,13,8,4
+PAC-013,49,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,11,8,5
+PAC-014,54,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,13,9,6
+PAC-015,29,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,7,2
+PAC-016,54,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,10,9,7
+PAC-017,29,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,14,8,5
+PAC-018,42,Masculino,Lumbociática Aguda,Terapia Manual,15,10,6
+PAC-019,55,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,15,6,4
+PAC-020,60,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,12,7,2
+PAC-021,47,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,10,7
+PAC-022,26,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,10,9,6
+PAC-023,39,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,8,3
+PAC-024,31,Femenino,Hernia Discal L4-L5,Electroterapia Avanzada,12,9,6
+PAC-025,37,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,7,3
+PAC-026,51,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,14,7,4
+PAC-027,42,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,5
+PAC-028,63,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,16,6,2
+PAC-029,53,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,7,8,4
+PAC-030,51,Masculino,Lumbociática Aguda,Protocolo Combinado,10,7,2
+PAC-031,28,Femenino,Hernia Discal L4-L5,Protocolo Combinado,10,6,0
+PAC-032,62,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,10,4
+PAC-033,22,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,9,6
+PAC-034,37,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,17,7,5
+PAC-035,25,Femenino,Lumbociática Aguda,Electroterapia Avanzada,11,8,5
+PAC-036,58,Femenino,Lumbociática Aguda,Electroterapia Avanzada,15,9,7
+PAC-037,55,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,11,8,4
+PAC-038,59,Femenino,Hernia Discal L4-L5,Protocolo Combinado,10,7,1
+PAC-039,31,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,16,7,5
+PAC-040,46,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,8,2
+PAC-041,41,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,14,8,6
+PAC-042,56,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,6,1
+PAC-043,57,Masculino,Lumbociática Aguda,Electroterapia Avanzada,14,6,2
+PAC-044,46,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,6,1
+PAC-045,53,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,10,8,5
+PAC-046,25,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,9,8,3
+PAC-047,31,Masculino,Hernia Discal L4-L5,Protocolo Combinado,12,10,6
+PAC-048,60,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,13,10,7
+PAC-049,54,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,6,2
+PAC-050,67,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,8,5
+PAC-051,59,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,5
+PAC-052,44,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,14,6,2
+PAC-053,46,Masculino,Lumbociática Aguda,Terapia Manual,10,7,2
+PAC-054,37,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,7,3
+PAC-055,33,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,15,8,6
+PAC-056,33,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,12,7,4
+PAC-057,51,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,13,8,5
+PAC-058,34,Femenino,Lumbociática Aguda,Terapia Manual,13,8,5
+PAC-059,36,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,13,7,5
+PAC-060,29,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,13,8,5
+PAC-061,54,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,5
+PAC-062,29,Masculino,Lumbociática Aguda,Terapia Manual,13,6,3
+PAC-063,24,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,9,3
+PAC-064,42,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,13,10,5
+PAC-065,58,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,9,6
+PAC-066,54,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,8,3
+PAC-067,42,Femenino,Lumbociática Aguda,Protocolo Combinado,10,6,0
+PAC-068,55,Femenino,Hernia Discal L4-L5,Protocolo Combinado,11,10,6
+PAC-069,24,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,9,3
+PAC-070,37,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,6,1
+PAC-071,22,Masculino,Lumbociática Aguda,Protocolo Combinado,11,6,2
+PAC-072,36,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,7,3
+PAC-073,65,Femenino,Lumbociática Aguda,Electroterapia Avanzada,15,10,7
+PAC-074,55,Masculino,Lumbociática Aguda,Terapia Manual,12,6,1
+PAC-075,36,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,8,3
+PAC-076,52,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,11,6,3
+PAC-077,54,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,11,10,7
+PAC-078,25,Femenino,Hernia Discal L4-L5,Terapia Manual,8,8,4
+PAC-079,41,Masculino,Lumbociática Aguda,Electroterapia Avanzada,17,6,2
+PAC-080,24,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,15,10,8
+PAC-081,47,Masculino,Lumbociática Aguda,Protocolo Combinado,10,7,3
+PAC-082,27,Femenino,Lumbociática Aguda,Protocolo Combinado,11,10,5
+PAC-083,59,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,12,9,6
+PAC-084,36,Femenino,Lumbociática Aguda,Protocolo Combinado,11,9,4
+PAC-085,61,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,10,6
+PAC-086,66,Masculino,Lumbociática Aguda,Electroterapia Avanzada,13,6,4
+PAC-087,45,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,11,6,2
+PAC-088,25,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,12,6,2
+PAC-089,43,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,15,6,4
+PAC-090,55,Femenino,Lumbociática Aguda,Electroterapia Avanzada,14,8,5
+PAC-091,59,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,9,3
+PAC-092,51,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,6,1
+PAC-093,39,Masculino,Lumbociática Aguda,Terapia Manual,11,6,1
+PAC-094,56,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,15,7,4
+PAC-095,35,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,16,7,4
+PAC-096,44,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,13,6,4
+PAC-097,43,Masculino,Lumbociática Aguda,Protocolo Combinado,6,10,4
+PAC-098,57,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,11,8,3
+PAC-099,41,Femenino,Lumbociática Aguda,Protocolo Combinado,13,8,3
+PAC-100,30,Femenino,Hernia Discal L4-L5,Electroterapia Avanzada,13,6,4
+PAC-101,57,Masculino,Lumbociática Aguda,Electroterapia Avanzada,11,9,6
+PAC-102,55,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,16,7,4
+PAC-103,36,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,13,9,4
+PAC-104,53,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,15,9,4
+PAC-105,26,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,9,10,5
+PAC-106,60,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,10,7
+PAC-107,50,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,4
+PAC-108,44,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,10,6
+PAC-109,56,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,10,4
+PAC-110,22,Masculino,Lumbociática Aguda,Protocolo Combinado,11,8,2
+PAC-111,54,Femenino,Lumbociática Aguda,Terapia Manual,11,9,5
+PAC-112,66,Masculino,Lumbociática Aguda,Terapia Manual,13,9,4
+PAC-113,30,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,14,6,3
+PAC-114,38,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,6
+PAC-115,47,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,13,9,6
+PAC-116,44,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,18,10,6
+PAC-117,65,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,15,8,5
+PAC-118,47,Femenino,Hernia Discal L4-L5,Electroterapia Avanzada,17,7,3
+PAC-119,55,Masculino,Lumbociática Aguda,Electroterapia Avanzada,14,7,4
+PAC-120,26,Femenino,Hernia Discal L4-L5,Terapia Manual,11,10,5
+PAC-121,32,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,11,10,4
+PAC-122,39,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,12,6,3
+PAC-123,43,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,8,2
+PAC-124,42,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,16,7,4
+PAC-125,28,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,8,2
+PAC-126,49,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,7,3
+PAC-127,32,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,17,10,8
+PAC-128,31,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,11,7,3
+PAC-129,45,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,9,5
+PAC-130,54,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,9,5
+PAC-131,61,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,9,3
+PAC-132,22,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,10,10,6
+PAC-133,30,Masculino,Lumbociática Aguda,Terapia Manual,15,7,4
+PAC-134,48,Femenino,Lumbociática Aguda,Protocolo Combinado,9,10,4
+PAC-135,61,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,9,7,2
+PAC-136,27,Femenino,Hernia Discal L4-L5,Electroterapia Avanzada,13,8,5
+PAC-137,51,Masculino,Lumbalgia Mecánica Crónica,Protocolo Combinado,8,10,5
+PAC-138,28,Masculino,Lumbalgia Mecánica Crónica,Terapia Manual,14,9,6
+PAC-139,64,Femenino,Hernia Discal L4-L5,Electroterapia Avanzada,15,6,3
+PAC-140,30,Femenino,Lumbalgia Mecánica Crónica,Protocolo Combinado,10,10,6
+PAC-141,47,Femenino,Lumbociática Aguda,Protocolo Combinado,10,8,3
+PAC-142,50,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,14,7,3
+PAC-143,54,Masculino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,13,9,7
+PAC-144,22,Femenino,Hernia Discal L4-L5,Protocolo Combinado,10,6,0
+PAC-145,60,Femenino,Lumbalgia Mecánica Crónica,Terapia Manual,16,6,1
+PAC-146,45,Femenino,Lumbociática Aguda,Electroterapia Avanzada,13,8,5
+PAC-147,63,Femenino,Lumbociática Aguda,Protocolo Combinado,7,6,0
+PAC-148,39,Femenino,Lumbociática Aguda,Protocolo Combinado,10,6,2
+PAC-149,67,Femenino,Lumbociática Aguda,Protocolo Combinado,12,9,5
+PAC-150,36,Femenino,Lumbalgia Mecánica Crónica,Electroterapia Avanzada,13,6,3
